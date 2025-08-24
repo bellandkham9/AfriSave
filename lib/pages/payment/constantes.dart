@@ -1,0 +1,3 @@
+const String API_KEY = '425460618683f58eb916368.96081682';
+const String SITE_ID = '105897184';
+const String NOTIFY_URL = 'YOUR_SITE_ID';
